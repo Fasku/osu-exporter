@@ -32,3 +32,5 @@ folder containing Realm.dll and realm-wrappers.dll. Select the directory
 holding client.realm and files as the lazer data folder.
 
 Sidebar and app icon artwork provided by Fasku.
+
+
